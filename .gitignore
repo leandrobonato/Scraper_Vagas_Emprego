@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Scraper de Vagas de Emprego - saídas geradas
+data/*.xlsx
+logs/*.log
+

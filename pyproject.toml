@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scraper-vagas-emprego"
+version = "1.0.0"
+description = "Scraper de vagas de emprego (LinkedIn e Indeed) com filtros e exportação para Excel"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.setuptools]
+packages = ["scraper_vagas", "scraper_vagas.scrapers", "scraper_vagas.utils"]
